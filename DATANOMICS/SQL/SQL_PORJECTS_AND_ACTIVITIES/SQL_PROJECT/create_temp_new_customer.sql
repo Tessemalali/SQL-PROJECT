@@ -1,0 +1,1 @@
+create temp new_customer
